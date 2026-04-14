@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta name="description" content="MRUGUNA — Premium cashew supply direct from Palasa. We offer the finest Jumbo and JH grade cashews across Vizag and Vijayawada.">
+  <meta name="keywords" content="cashew, premium cashew, W180, W240, W320, cashew supply, Palasa, Vizag, Vijayawada, MRUGUNA">
+  <title>MRUGUNA — Premium Cashew Supply | Direct from Palasa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥜</text></svg>">
+
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ffb77d",
+            "tertiary-fixed": "#c7e7ff",
+            "on-error": "#690005",
+            "secondary-fixed-dim": "#e9c400",
+            "surface-container-low": "#1c1b1b",
+            "primary-container": "#ff8c00",
+            "on-tertiary-fixed-variant": "#004c6c",
+            "outline": "#a48c7a",
+            "secondary-container": "#ffdb3c",
+            "primary-fixed": "#ffdcc3",
+            "on-tertiary": "#00344c",
+            "tertiary": "#85cfff",
+            "on-tertiary-fixed": "#001e2e",
+            "primary-fixed-dim": "#ffb77d",
+            "inverse-surface": "#e5e2e1",
+            "on-primary": "#4d2600",
+            "surface-container-highest": "#353534",
+            "surface-tint": "#ffb77d",
+            "outline-variant": "#564334",
+            "tertiary-fixed-dim": "#85cfff",
+            "surface-container-lowest": "#0e0e0e",
+            "on-primary-fixed": "#2f1500",
+            "surface-variant": "#353534",
+            "on-surface": "#e5e2e1",
+            "on-secondary-container": "#725f00",
+            "surface-dim": "#131313",
+            "surface": "#131313",
+            "tertiary-container": "#00b5fc",
+            "on-tertiary-container": "#004360",
+            "on-error-container": "#ffdad6",
+            "secondary": "#fff9ef",
+            "inverse-primary": "#904d00",
+            "error": "#ffb4ab",
+            "inverse-on-surface": "#313030",
+            "surface-container-high": "#2a2a2a",
+            "on-primary-fixed-variant": "#6e3900",
+            "error-container": "#93000a",
+            "secondary-fixed": "#ffe16d",
+            "on-primary-container": "#623200",
+            "on-surface-variant": "#ddc1ae",
+            "on-background": "#e5e2e1",
+            "on-secondary-fixed": "#221b00",
+            "surface-bright": "#3a3939",
+            "background": "#131313",
+            "on-secondary": "#3a3000",
+            "surface-container": "#201f1f",
+            "on-secondary-fixed-variant": "#544600"
+          },
+          borderRadius: {
+            DEFAULT: "0.125rem",
+            lg: "0.25rem",
+            xl: "0.5rem",
+            full: "0.75rem"
+          },
+          fontFamily: {
+            headline: ["Epilogue"],
+            body: ["Manrope"],
+            label: ["Manrope"]
+          }
+        },
+      },
+    }
+  </script>
+
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .gilded-gradient {
+      background: linear-gradient(135deg, #ffb77d 0%, #ff8c00 100%);
+    }
+
+    .text-glow {
+      text-shadow: 0 0 40px rgba(255, 183, 125, 0.25), 0 0 80px rgba(255, 140, 0, 0.1);
+    }
+
+    /* Smooth scrolling */
+    html { scroll-behavior: smooth; }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #131313; }
+    ::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #ff8c00; }
+
+    /* Selection */
+    ::selection { background: #ff8c00; color: #131313; }
+
+    /* Preloader */
+    .preloader {
+      position: fixed; inset: 0; z-index: 10000; background: #0e0e0e;
+      display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 24px;
+      transition: opacity 0.7s ease, visibility 0.7s ease;
+    }
+    .preloader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .preloader-logo {
+      font-family: 'Epilogue', sans-serif; font-size: 3.5rem; font-weight: 900; letter-spacing: -2px;
+      background: linear-gradient(135deg, #ffb77d, #ff8c00);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      animation: pulse-glow 1.5s ease-in-out infinite;
+    }
+    .preloader-bar {
+      width: 200px; height: 2px; background: #1c1b1b; border-radius: 2px; overflow: hidden;
+    }
+    .preloader-bar::after {
+      content: ''; display: block; width: 40%; height: 100%;
+      background: linear-gradient(135deg, #ffb77d, #ff8c00); border-radius: 2px;
+      animation: loading-bar 1s ease-in-out infinite;
+    }
+    @keyframes loading-bar { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+    @keyframes pulse-glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+    /* Reveal animation */
+    .reveal-up {
+      opacity: 0; transform: translateY(50px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-up.revealed { opacity: 1; transform: translateY(0); }
+
+    .reveal-scale {
+      opacity: 0; transform: scale(0.95);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-scale.revealed { opacity: 1; transform: scale(1); }
+
+    /* Product card shimmer on hover */
+    .product-shine { position: relative; overflow: hidden; }
+    .product-shine::before {
+      content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,183,125,0.04), transparent);
+      transition: left 0.6s ease;
+      z-index: 1;
+    }
+    .product-shine:hover::before { left: 100%; }
+
+    /* Animated underline for product headers */
+    .grade-underline {
+      position: relative; display: inline-block;
+    }
+    .grade-underline::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+      background: linear-gradient(135deg, #ffb77d, #ff8c00);
+      transition: width 0.4s ease;
+    }
+    .grade-underline:hover::after { width: 100%; }
+
+    /* Floating cashew particles */
+    .float-particle {
+      position: absolute; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,140,0,0.08), transparent 70%);
+      pointer-events: none; animation: float-drift 18s ease-in-out infinite;
+    }
+    @keyframes float-drift {
+      0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+      25% { transform: translateY(-30px) translateX(15px) scale(1.05); }
+      50% { transform: translateY(-10px) translateX(-10px) scale(0.97); }
+      75% { transform: translateY(-40px) translateX(5px) scale(1.03); }
+    }
+
+    /* Cursor glow */
+    .cursor-glow {
+      position: fixed; width: 350px; height: 350px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 140, 0, 0.04) 0%, transparent 70%);
+      pointer-events: none; z-index: 9999; transform: translate(-50%, -50%);
+      transition: opacity 0.3s ease; opacity: 0;
+    }
+    .cursor-glow.active { opacity: 1; }
+
+    /* Product section special divider */
+    .section-divider {
+      width: 100%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,140,0,0.3), transparent);
+    }
+
+    /* Bento card glow border on hover */
+    .bento-glow {
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .bento-glow:hover {
+      box-shadow: 0 0 0 1px rgba(255,140,0,0.2), 0 20px 60px rgba(0,0,0,0.5), 0 0 40px rgba(255,140,0,0.05);
+    }
+
+    /* Marquee for product section */
+    .marquee-track {
+      display: flex; width: max-content;
+      animation: marquee-scroll 30s linear infinite;
+    }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+
+    /* Number counter animation */
+    .counter-value {
+      display: inline-block;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Mobile nav */
+    .mobile-menu {
+      position: fixed; top: 0; right: -100%; width: 280px; height: 100vh;
+      background: #0e0e0e; border-left: 1px solid rgba(255,255,255,0.06);
+      transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 100; display: flex; flex-direction: column; justify-content: center; padding: 40px;
+    }
+    .mobile-menu.open { right: 0; }
+    .mobile-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 99;
+      opacity: 0; visibility: hidden; transition: all 0.3s ease;
+    }
+    .mobile-overlay.open { opacity: 1; visibility: visible; }
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed; bottom: 28px; right: 28px; width: 48px; height: 48px;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #ffb77d, #ff8c00); color: #131313;
+      border: none; border-radius: 14px; cursor: pointer; z-index: 90;
+      opacity: 0; visibility: hidden; transform: translateY(20px);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 20px rgba(255,140,0,0.25);
+    }
+    .back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+    .back-to-top:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(255,140,0,0.4); }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .hero-title { font-size: 3rem !important; }
+    }
+  </style>
+</head>
+
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">MRUGUNA</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-[#131313]/60 backdrop-blur-xl" id="navbar">
+    <div class="flex justify-between items-center px-6 md:px-8 py-5 w-full max-w-screen-2xl mx-auto">
+      <a href="#hero" class="text-2xl font-black text-[#e5e2e1] tracking-tighter font-headline">MRUGUNA</a>
+      <div class="hidden md:flex items-center space-x-10" id="navLinksDesktop">
+        <a class="font-headline tracking-tight text-orange-400 font-bold border-b-2 border-orange-500 pb-1 transition-all duration-300 nav-link" href="#hero" data-section="hero">Home</a>
+        <a class="font-headline tracking-tight text-[#e5e2e1] opacity-70 hover:opacity-100 hover:text-orange-300 transition-all duration-300 nav-link" href="#about" data-section="about">About</a>
+        <a class="font-headline tracking-tight text-[#e5e2e1] opacity-70 hover:opacity-100 hover:text-orange-300 transition-all duration-300 nav-link" href="#grades" data-section="grades">Grades</a>
+        <a class="font-headline tracking-tight text-[#e5e2e1] opacity-70 hover:opacity-100 hover:text-orange-300 transition-all duration-300 nav-link" href="#contact" data-section="contact">Contact</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#contact" class="hidden sm:inline-block bg-primary-container text-on-primary-container px-6 py-2.5 font-headline font-bold text-sm tracking-tight rounded-lg hover:scale-95 transition-transform active:scale-90">
+          Get Quote
+        </a>
+        <!-- Mobile hamburger -->
+        <button class="md:hidden flex flex-col gap-[5px] p-1" id="mobileToggle" aria-label="Menu">
+          <span class="w-6 h-[2px] bg-[#e5e2e1] rounded transition-all duration-300" id="bar1"></span>
+          <span class="w-6 h-[2px] bg-[#e5e2e1] rounded transition-all duration-300" id="bar2"></span>
+          <span class="w-6 h-[2px] bg-[#e5e2e1] rounded transition-all duration-300" id="bar3"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="flex flex-col gap-8">
+      <a class="font-headline text-2xl font-bold text-[#e5e2e1] hover:text-orange-400 transition-colors mobile-link" href="#hero">Home</a>
+      <a class="font-headline text-2xl font-bold text-[#e5e2e1] hover:text-orange-400 transition-colors mobile-link" href="#about">About</a>
+      <a class="font-headline text-2xl font-bold text-[#e5e2e1] hover:text-orange-400 transition-colors mobile-link" href="#grades">Grades</a>
+      <a class="font-headline text-2xl font-bold text-[#e5e2e1] hover:text-orange-400 transition-colors mobile-link" href="#contact">Contact</a>
+      <a href="#contact" class="gilded-gradient text-on-primary px-8 py-4 font-headline font-bold text-center rounded-lg mt-4 mobile-link">Get Quote</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="relative min-h-screen flex items-center overflow-hidden" id="hero">
+      <!-- Background -->
+      <div class="absolute inset-0 z-0">
+        <img class="w-full h-full object-cover opacity-35" src="assets/images/hero-cashews.png" alt="Premium Cashews">
+        <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+      </div>
+
+      <!-- Floating particles -->
+      <div class="float-particle" style="width:300px;height:300px;top:8%;right:-4%;animation-delay:0s"></div>
+      <div class="float-particle" style="width:200px;height:200px;bottom:15%;left:-3%;animation-delay:-6s"></div>
+      <div class="float-particle" style="width:160px;height:160px;top:45%;left:25%;animation-delay:-12s"></div>
+
+      <div class="relative z-10 max-w-screen-2xl mx-auto px-6 md:px-8 grid grid-cols-12 gap-8 items-center pt-20">
+        <div class="col-span-12 lg:col-span-7">
+          <span class="inline-block uppercase tracking-[0.3em] text-secondary-fixed mb-6 font-semibold text-sm reveal-up">Trusted Premium Cashew Supplier · Palasa, AP</span>
+          <h1 class="font-headline text-5xl sm:text-6xl md:text-8xl font-black tracking-tighter leading-[0.9] mb-8 text-[#e5e2e1] text-glow hero-title reveal-up" style="transition-delay:0.1s">
+            Sourced Pure. <br> <span class="text-primary italic">Delivered</span> Premium.
+          </h1>
+          <p class="text-on-surface-variant max-w-xl mb-10 leading-relaxed font-light text-lg reveal-up" style="transition-delay:0.2s">
+            MRUGUNA supplies all grades of hand-sorted, premium-quality cashews — straight from the farms of Palasa to businesses across Vizag &amp; Vijayawada. No middlemen. No compromise.
+          </p>
+          <div class="flex flex-wrap gap-4 reveal-up" style="transition-delay:0.3s">
+            <a class="gilded-gradient text-on-primary px-8 md:px-10 py-4 md:py-5 font-headline font-bold text-base md:text-lg rounded-lg shadow-xl hover:shadow-primary/20 hover:scale-[1.02] transition-all" href="#grades">Explore Grades</a>
+            <a class="border border-outline-variant text-[#e5e2e1] px-8 md:px-10 py-4 md:py-5 font-headline font-bold text-base md:text-lg rounded-lg hover:bg-surface-container-high transition-all" href="#contact">Direct Inquiry</a>
+          </div>
+
+          <!-- Phone numbers -->
+          <div class="flex flex-wrap items-center gap-6 mt-8 reveal-up" style="transition-delay:0.35s">
+            <a href="tel:+918179280692" class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group">
+              <span class="material-symbols-outlined text-primary text-lg">call</span>
+              <span class="font-body text-sm font-medium tracking-wide">+91 81792 80692</span>
+            </a>
+            <span class="text-[#e5e2e1]/20 hidden sm:inline">|</span>
+            <a href="tel:+919398858028" class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group">
+              <span class="material-symbols-outlined text-primary text-lg">call</span>
+              <span class="font-body text-sm font-medium tracking-wide">+91 93988 58028</span>
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div class="flex flex-wrap gap-10 md:gap-16 mt-14 pt-10 border-t border-[#e5e2e1]/10 reveal-up" style="transition-delay:0.4s">
+            <div>
+              <h3 class="font-headline text-3xl md:text-4xl font-black text-primary counter-value" data-target="100" data-suffix="%">0%</h3>
+              <p class="text-xs uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">Natural & Pure</p>
+            </div>
+            <div>
+              <h3 class="font-headline text-3xl md:text-4xl font-black text-primary counter-value" data-target="6" data-suffix="+">0+</h3>
+              <p class="text-xs uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">Cashew Grades</p>
+            </div>
+            <div>
+              <h3 class="font-headline text-3xl md:text-4xl font-black text-primary counter-value" data-target="2" data-suffix="">0</h3>
+              <p class="text-xs uppercase tracking-[0.2em] text-on-surface-variant/60 mt-1">Regions Served</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating cashew fruit -->
+        <div class="hidden lg:block col-span-5 relative">
+          <div class="relative w-[320px] ml-auto" style="animation: float-cashew 6s ease-in-out infinite;">
+            <img src="assets/images/cashew-fruit.png" alt="Cashew Fruit" class="w-full rounded-2xl border border-primary/20 shadow-2xl" style="filter: drop-shadow(0 20px 40px rgba(255,140,0,0.15));">
+          </div>
+        </div>
+      </div>
+
+      <style>
+        @keyframes float-cashew {
+          0%, 100% { transform: translateY(0) rotate(0deg); }
+          50% { transform: translateY(-20px) rotate(2deg); }
+        }
+      </style>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="py-16 md:py-20 bg-surface-container-lowest" id="about">
+      <div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <!-- Image -->
+          <div class="relative order-2 lg:order-1 reveal-up">
+            <div class="aspect-[16/10] bg-surface-container-low rounded-lg overflow-hidden relative">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="assets/images/about-farm.png" alt="Cashew orchard in Palasa">
+            </div>
+          </div>
+          <!-- Text -->
+          <div class="order-1 lg:order-2 reveal-up" style="transition-delay:0.15s">
+            <h2 class="font-headline text-3xl md:text-4xl font-extrabold mb-5 text-[#e5e2e1]">
+              Quality Without <span class="text-secondary-fixed">Compromise.</span>
+            </h2>
+            <p class="text-on-surface-variant text-base font-light leading-relaxed mb-8">
+              MRUGUNA was founded on a singular obsession: to bring the legendary Palasa cashew to the global stage. Every nut is hand-sorted and quality-checked. Our operations in Vizag and Vijayawada serve as the bridge between the harvest and your table.
+            </p>
+            <div class="grid grid-cols-3 gap-6">
+              <div>
+                <h4 class="text-primary font-headline font-bold text-xl">Palasa Origin</h4>
+                <p class="text-xs text-on-surface-variant/70 uppercase tracking-tight">Certified Sourcing</p>
+              </div>
+              <div>
+                <h4 class="text-primary font-headline font-bold text-xl">100% Pure</h4>
+                <p class="text-xs text-on-surface-variant/70 uppercase tracking-tight">Purity Guaranteed</p>
+              </div>
+              <div>
+                <h4 class="text-primary font-headline font-bold text-xl">Direct Supply</h4>
+                <p class="text-xs text-on-surface-variant/70 uppercase tracking-tight">No Middlemen</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT GRADES — BENTO GRID ===== -->
+    <section class="py-24 md:py-36 bg-surface relative overflow-hidden" id="grades">
+      <!-- Top divider -->
+      <div class="section-divider mb-16 md:mb-24"></div>
+
+      <!-- Marquee banner -->
+      <div class="overflow-hidden mb-16 md:mb-20 opacity-[0.07]">
+        <div class="marquee-track">
+          <span class="font-headline text-[8rem] md:text-[12rem] font-black tracking-tighter whitespace-nowrap text-primary">
+            W180 — W240 — W320 — JH FIRST — JH SECOND — W180 — W240 — W320 — JH FIRST — JH SECOND —&nbsp;
+          </span>
+          <span class="font-headline text-[8rem] md:text-[12rem] font-black tracking-tighter whitespace-nowrap text-primary">
+            W180 — W240 — W320 — JH FIRST — JH SECOND — W180 — W240 — W320 — JH FIRST — JH SECOND —&nbsp;
+          </span>
+        </div>
+      </div>
+
+      <div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+        <!-- Section Header -->
+        <div class="mb-12 md:mb-20 reveal-up">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+            <div>
+              <p class="text-on-surface-variant tracking-[0.3em] uppercase font-label text-sm mb-3">Graded for Excellence</p>
+              <h2 class="font-headline text-4xl md:text-6xl font-black text-[#e5e2e1]">The Selection</h2>
+            </div>
+            <p class="text-on-surface-variant max-w-md font-light leading-relaxed">
+              From the largest whole cashews to perfectly split halves — every grade is sourced, processed, and packed with uncompromising quality.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
+
+          <!-- ★ KING JUMBO W180 — 2-col span hero card -->
+          <div class="md:col-span-2 bg-surface-container-low p-8 md:p-10 rounded-lg flex flex-col justify-between min-h-[420px] md:min-h-[500px] relative overflow-hidden group bento-glow product-shine reveal-scale">
+            <div class="relative z-10">
+              <div class="flex items-center gap-3 mb-6 flex-wrap">
+                <span class="bg-secondary-container text-on-secondary-container px-4 py-1.5 text-xs font-bold rounded-full uppercase tracking-wider">Most Exclusive</span>
+                <span class="text-primary font-bold text-lg">W180</span>
+              </div>
+              <h3 class="font-headline text-3xl md:text-5xl font-bold text-[#e5e2e1] mb-4 grade-underline">King Jumbo Grade</h3>
+              <p class="text-on-surface-variant max-w-sm text-base md:text-lg leading-relaxed">
+                The rarest and largest kernels, meticulously selected for their creamy texture and impressive size. The crown jewel of our collection.
+              </p>
+            </div>
+            <div class="relative z-10 mt-8">
+              <a class="inline-flex items-center gap-2 font-headline font-bold text-primary text-lg group-hover:gap-4 transition-all duration-300" href="#contact">
+                Contact for Pricing <span class="material-symbols-outlined">arrow_forward</span>
+              </a>
+            </div>
+            <img class="absolute right-0 bottom-0 w-1/2 h-full object-cover opacity-20 group-hover:opacity-40 group-hover:scale-105 transition-all duration-700" src="assets/images/jumbo-cashews.png" alt="W180 King Jumbo Cashews">
+          </div>
+
+          <!-- W240 -->
+          <div class="bg-surface-container-high p-8 md:p-10 rounded-lg flex flex-col justify-between min-h-[280px] group bento-glow product-shine reveal-scale" style="transition-delay:0.1s">
+            <div>
+              <span class="text-primary-fixed-dim font-bold block mb-4 text-lg">W240</span>
+              <h3 class="font-headline text-2xl md:text-3xl font-bold text-[#e5e2e1] mb-4 grade-underline">Large Premium</h3>
+              <p class="text-on-surface-variant text-sm leading-relaxed">Perfectly white, wholesome kernels with a rich, buttery finish. Ideal for premium retail packaging.</p>
+            </div>
+            <div class="mt-8">
+              <a class="inline-flex items-center gap-2 font-headline font-bold text-primary text-sm group-hover:gap-3 transition-all duration-300" href="#contact">
+                Contact for Pricing <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- W320 -->
+          <div class="bg-surface-container-high p-8 md:p-10 rounded-lg flex flex-col justify-between min-h-[280px] group bento-glow product-shine reveal-scale" style="transition-delay:0.15s">
+            <div>
+              <span class="text-primary-fixed-dim font-bold block mb-4 text-lg">W320</span>
+              <h3 class="font-headline text-2xl md:text-3xl font-bold text-[#e5e2e1] mb-4 grade-underline">Standard Choice</h3>
+              <p class="text-on-surface-variant text-sm leading-relaxed">The most popular selection for daily luxury snacking and high-end culinary use across India.</p>
+            </div>
+            <div class="mt-8">
+              <a class="inline-flex items-center gap-2 font-headline font-bold text-primary text-sm group-hover:gap-3 transition-all duration-300" href="#contact">
+                Contact for Pricing <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- JH First Grade — with image -->
+          <div class="bg-[#1c1b1b] p-8 md:p-10 rounded-lg flex flex-col justify-between min-h-[320px] border border-primary/10 relative overflow-hidden group bento-glow product-shine reveal-scale" style="transition-delay:0.2s">
+            <div class="relative z-10">
+              <span class="text-secondary-fixed font-bold block mb-4 text-lg">JH Series</span>
+              <h3 class="font-headline text-2xl md:text-3xl font-bold text-[#e5e2e1] mb-4 grade-underline">JH First Grade</h3>
+              <p class="text-on-surface-variant text-sm leading-relaxed">Superior quality halves, ideal for desserts, sweets, and gourmet toppings. Premium split with consistent sizing.</p>
+            </div>
+            <div class="relative z-10 mt-8">
+              <a class="inline-flex items-center gap-2 font-headline font-bold text-primary text-sm group-hover:gap-3 transition-all duration-300" href="#contact">
+                Contact for Pricing <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </a>
+            </div>
+            <img class="absolute right-0 bottom-0 w-2/5 h-full object-cover opacity-15 group-hover:opacity-30 transition-all duration-700" src="assets/images/jh-cashews.png" alt="JH First Grade Cashews">
+          </div>
+
+          <!-- JH Second Grade -->
+          <div class="bg-surface-container-low p-8 md:p-10 rounded-lg flex flex-col justify-between min-h-[280px] group bento-glow product-shine reveal-scale" style="transition-delay:0.25s">
+            <div>
+              <span class="text-secondary-fixed font-bold block mb-4 text-lg">JH Series</span>
+              <h3 class="font-headline text-2xl md:text-3xl font-bold text-[#e5e2e1] mb-4 grade-underline">JH Second Grade</h3>
+              <p class="text-on-surface-variant text-sm leading-relaxed">Consistent flavor profile, specifically graded for industrial and boutique confectionery use.</p>
+            </div>
+            <div class="mt-8">
+              <a class="inline-flex items-center gap-2 font-headline font-bold text-primary text-sm group-hover:gap-3 transition-all duration-300" href="#contact">
+                Contact for Pricing <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="mt-16 md:mt-20 text-center reveal-up">
+          <p class="text-on-surface-variant mb-6 text-lg">Looking for bulk orders or custom grading?</p>
+          <a href="#contact" class="gilded-gradient text-on-primary px-10 py-5 font-headline font-bold text-lg rounded-lg shadow-xl hover:shadow-primary/20 hover:scale-[1.02] transition-all inline-flex items-center gap-3">
+            Request Custom Quote
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom divider -->
+      <div class="section-divider mt-16 md:mt-24"></div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="py-24 md:py-32 bg-surface-container-lowest" id="why-us">
+      <div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+        <div class="text-center mb-16 md:mb-20 reveal-up">
+          <p class="text-on-surface-variant tracking-[0.3em] uppercase font-label text-sm mb-3">Why MRUGUNA</p>
+          <h2 class="font-headline text-4xl md:text-5xl font-black text-[#e5e2e1]">Built on Trust</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-surface-container-low p-8 rounded-lg border border-[#e5e2e1]/5 hover:border-primary/20 transition-all duration-500 group reveal-up">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-primary text-2xl">workspace_premium</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-[#e5e2e1] mb-3">Unmatched Quality</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Hand-sorted and graded to meet the highest standards. We reject anything less than perfect.</p>
+          </div>
+
+          <div class="bg-surface-container-low p-8 rounded-lg border border-[#e5e2e1]/5 hover:border-primary/20 transition-all duration-500 group reveal-up" style="transition-delay:0.08s">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-primary text-2xl">location_on</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-[#e5e2e1] mb-3">Direct from Source</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Straight from Palasa — no middlemen, no compromises. Freshest cashews at the best price.</p>
+          </div>
+
+          <div class="bg-surface-container-low p-8 rounded-lg border border-[#e5e2e1]/5 hover:border-primary/20 transition-all duration-500 group reveal-up" style="transition-delay:0.16s">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-primary text-2xl">verified</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-[#e5e2e1] mb-3">Trusted & Reliable</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Consistent supply, transparent dealings, and long-term partnerships with our clients.</p>
+          </div>
+
+          <div class="bg-surface-container-low p-8 rounded-lg border border-[#e5e2e1]/5 hover:border-primary/20 transition-all duration-500 group reveal-up" style="transition-delay:0.08s">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-primary text-2xl">inventory_2</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-[#e5e2e1] mb-3">Custom Packaging</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Bulk or retail — flexible packaging solutions tailored to your business needs.</p>
+          </div>
+
+          <div class="bg-surface-container-low p-8 rounded-lg border border-[#e5e2e1]/5 hover:border-primary/20 transition-all duration-500 group reveal-up" style="transition-delay:0.16s">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-primary text-2xl">local_shipping</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-[#e5e2e1] mb-3">Swift Delivery</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Efficient logistics across Vizag and Vijayawada, packed and dispatched with care.</p>
+          </div>
+
+          <div class="bg-surface-container-low p-8 rounded-lg border border-[#e5e2e1]/5 hover:border-primary/20 transition-all duration-500 group reveal-up" style="transition-delay:0.24s">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-primary text-2xl">support_agent</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold text-[#e5e2e1] mb-3">Personal Service</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Talk directly to our team. We deliver solutions that work for your specific requirements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="py-24 md:py-32 bg-surface" id="contact">
+      <div class="section-divider mb-16 md:mb-24"></div>
+      <div class="max-w-screen-2xl mx-auto px-6 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+          <!-- Info -->
+          <div class="reveal-up">
+            <h2 class="font-headline text-4xl md:text-5xl font-black text-[#e5e2e1] mb-8">
+              Secure Your <br> <span class="text-primary">Harvest Allocation.</span>
+            </h2>
+            <p class="text-on-surface-variant mb-12 text-lg font-light leading-relaxed">
+              Whether you are looking for bulk supply for retail or a boutique order for a gift, our team is ready to assist you.
+            </p>
+
+            <div class="space-y-6 md:space-y-8">
+              <div class="flex items-start gap-5 md:gap-6">
+                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-primary">call</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#e5e2e1] mb-1">Call for Direct Orders</h4>
+                  <p class="text-on-surface-variant">
+                    <a href="tel:+918179280692" class="hover:text-primary transition-colors">+91 8179280692</a><br>
+                    <a href="tel:+919398858028" class="hover:text-primary transition-colors">+91 9398858028</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5 md:gap-6">
+                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-primary">mail</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#e5e2e1] mb-1">Email Inquiries</h4>
+                  <p class="text-on-surface-variant">
+                    <a href="mailto:mruguna2112@gmail.com" class="hover:text-primary transition-colors">mruguna2112@gmail.com</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5 md:gap-6">
+                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-primary">distance</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#e5e2e1] mb-1">Operational Hubs</h4>
+                  <p class="text-on-surface-variant">Palasa, Vizag &amp; Vijayawada, Andhra Pradesh</p>
+                </div>
+              </div>
+
+              <!-- Social -->
+              <div class="flex gap-3 pt-4">
+                <a href="https://instagram.com/mruguna2112" target="_blank" rel="noopener" class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center border border-[#e5e2e1]/5 hover:bg-primary hover:border-transparent transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="tel:+918179280692" class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center border border-[#e5e2e1]/5 hover:bg-primary hover:border-transparent transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20" aria-label="Phone">
+                  <span class="material-symbols-outlined text-sm">call</span>
+                </a>
+                <a href="mailto:mruguna2112@gmail.com" class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center border border-[#e5e2e1]/5 hover:bg-primary hover:border-transparent transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20" aria-label="Email">
+                  <span class="material-symbols-outlined text-sm">mail</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="bg-surface-container-low p-8 md:p-12 rounded-lg border border-outline-variant/10 reveal-up" style="transition-delay:0.15s">
+            <form id="contactForm" class="space-y-5 md:space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
+                <div class="space-y-2">
+                  <label class="text-xs uppercase tracking-widest text-on-surface-variant font-bold" for="name">Full Name</label>
+                  <input id="name" name="name" class="w-full bg-surface-container-high border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/50 text-[#e5e2e1] placeholder:text-[#e5e2e1]/30" type="text" placeholder="Your name" required>
+                </div>
+                <div class="space-y-2">
+                  <label class="text-xs uppercase tracking-widest text-on-surface-variant font-bold" for="phone">Mobile Number</label>
+                  <input id="phone" name="phone" class="w-full bg-surface-container-high border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/50 text-[#e5e2e1] placeholder:text-[#e5e2e1]/30" type="tel" placeholder="Your phone number" required>
+                </div>
+              </div>
+              <div class="space-y-2">
+                <label class="text-xs uppercase tracking-widest text-on-surface-variant font-bold" for="email">Email Address</label>
+                <input id="email" name="email" class="w-full bg-surface-container-high border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/50 text-[#e5e2e1] placeholder:text-[#e5e2e1]/30" type="email" placeholder="your@email.com" required>
+              </div>
+              <div class="space-y-2">
+                <label class="text-xs uppercase tracking-widest text-on-surface-variant font-bold" for="product">Interested Grade</label>
+                <select id="product" name="product" class="w-full bg-surface-container-high border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/50 text-[#e5e2e1]">
+                  <option value="">Select a grade</option>
+                  <option value="w180">W180 (Premium Jumbo)</option>
+                  <option value="w240">W240 (Large)</option>
+                  <option value="w320">W320 (Standard)</option>
+                  <option value="jh-first">JH First Grade (Halves)</option>
+                  <option value="jh-second">JH Second Grade (Halves)</option>
+                  <option value="bulk">Bulk / Wholesale</option>
+                </select>
+              </div>
+              <div class="space-y-2">
+                <label class="text-xs uppercase tracking-widest text-on-surface-variant font-bold" for="message">Inquiry Details</label>
+                <textarea id="message" name="message" class="w-full bg-surface-container-high border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/50 text-[#e5e2e1] placeholder:text-[#e5e2e1]/30" rows="4" placeholder="Tell us about your requirements..." required></textarea>
+              </div>
+              <button type="submit" id="formSubmitBtn" class="w-full gilded-gradient text-on-primary py-5 font-headline font-bold text-lg rounded-lg shadow-xl hover:shadow-primary/20 hover:scale-[1.01] transition-all active:scale-[0.99]">
+                Send Inquiry
+              </button>
+              <div id="formStatus" class="hidden rounded-lg p-4 text-sm font-medium"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-surface-container-lowest w-full border-t border-[#e5e2e1]/10">
+    <div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-12 py-12 md:py-16 w-full max-w-screen-2xl mx-auto gap-8">
+      <div class="text-center md:text-left">
+        <div class="text-xl font-bold text-[#e5e2e1] font-headline mb-3">MRUGUNA</div>
+        <p class="font-body text-sm uppercase tracking-widest text-[#e5e2e1]/50">© 2026 Mruguna Cashews. Vizag &amp; Vijayawada Operations.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+        <a class="font-body text-sm uppercase tracking-widest text-[#e5e2e1]/50 hover:text-orange-500 transition-colors" href="https://instagram.com/mruguna2112" target="_blank" rel="noopener">Instagram</a>
+        <a class="font-body text-sm uppercase tracking-widest text-[#e5e2e1]/50 hover:text-orange-500 transition-colors" href="#">Privacy Policy</a>
+        <a class="font-body text-sm uppercase tracking-widest text-[#e5e2e1]/50 hover:text-orange-500 transition-colors" href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <span class="material-symbols-outlined">keyboard_arrow_up</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
